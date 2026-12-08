@@ -72,13 +72,53 @@ CryptoQuant is a blockchain data analytics platform providing real-time and hist
 
 Everything profiled for CryptoQuant is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cryptoquant/](https://apis.io/providers/cryptoquant/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (45)
 
-- [CryptoQuant Exchange Flows API](https://apis.io/apis/cryptoquant/cryptoquant-exchange-flows-api/) — Inflow, outflow, and reserve metrics for major exchanges.
-- [CryptoQuant Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-market-data-api/) — Price, open interest, and derivatives metrics.
-- [CryptoQuant Miner API](https://apis.io/apis/cryptoquant/cryptoquant-miner-api/) — Miner reserve, position index, and outflow metrics.
-- [CryptoQuant On-Chain API](https://apis.io/apis/cryptoquant/cryptoquant-on-chain-api/) — Network indicators including SOPR, MVRV, NVT, and active addresses.
-- [CryptoQuant Stablecoins API](https://apis.io/apis/cryptoquant/cryptoquant-stablecoins-api/) — Stablecoin supply ratio and exchange metrics.
+- [CryptoQuant Alt Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-alt-market-data-api/) — This namespace contains endpoints to retrieve metrics related to the value of tokens.
+- [CryptoQuant Available Endpoints API](https://apis.io/apis/cryptoquant/cryptoquant-available-endpoints-api/) — Discover all available endpoints
+- [CryptoQuant BTC Entity Status API](https://apis.io/apis/cryptoquant/cryptoquant-btc-entity-status-api/) — Entity List of Bitcoin API with Status
+- [CryptoQuant BTC Exchange Flows API](https://apis.io/apis/cryptoquant/cryptoquant-btc-exchange-flows-api/) — This endpoint returns the flows of BTC into exchange wallets for as far back as we track. We constantly keep updating new exchange wallets, which means that…
+- [CryptoQuant BTC Flow Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-btc-flow-indicator-api/) — This namespace contains endpoints to retrieve Fund Flow ratio, Miners' Position Index(MPI), and etc. We provide certain indicators to avoid any risks,…
+- [CryptoQuant BTC Fund Data API](https://apis.io/apis/cryptoquant/cryptoquant-btc-fund-data-api/) — This namespace cointains endpoints to retreive metrics related to regulated funds such as trust, including market price, market volume, market premium, and…
+- [CryptoQuant BTC Inter Entity Flows API](https://apis.io/apis/cryptoquant/cryptoquant-btc-inter-entity-flows-api/) — This namespace contains endpoints to retrieve inter entity flows data (e.g. flow between miners and exchanges). Data entries were collected from the first…
+- [CryptoQuant BTC Lightning Statistics API](https://apis.io/apis/cryptoquant/cryptoquant-btc-lightning-statistics-api/) — This namespace contains endpoints to retrieve statistics on Lightning Network. We provide certain metrics such as the number of channel, nodes and network…
+- [CryptoQuant BTC Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-btc-market-data-api/) — This namespace contains endpoints to retrieve metrics related to the value of Bitcoin, including price, open interest, market cap, realized cap, etc. On top…
+- [CryptoQuant BTC Market Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-btc-market-indicator-api/) — This namespace contains endpoints to retrieve MVRV(Market-Value-to-Realized-Value), Estimated Leverage Ratio, and etc. We provide certain indicators to…
+- [CryptoQuant BTC Mempool Statistics API](https://apis.io/apis/cryptoquant/cryptoquant-btc-mempool-statistics-api/) — This namespace contains endpoints to retrieve statistics on Memory Pool in Bitcoin network. We provide certain metrics such as transaction count, total…
+- [CryptoQuant BTC Miner Data API](https://apis.io/apis/cryptoquant/cryptoquant-btc-miner-data-api/) — This namespace contains endpoints to retrieve statistics on Bitcoin miners. We provide certain metrics such as rewards from coinbase or miners, the number…
+- [CryptoQuant BTC Miner Flows API](https://apis.io/apis/cryptoquant/cryptoquant-btc-miner-flows-api/) — This namespace contains endpoints to retrieve data related to Bitcoin miners(i.e. mining pools and its participants). We provide metrics related to miner…
+- [CryptoQuant BTC Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-btc-network-data-api/) — Bitcoin on-chain network data including but not limited to token movements, fees, supply, address movements, etc. All metrics have data entries starting…
+- [CryptoQuant BTC Network Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-btc-network-indicator-api/) — This namespace contains endpoints to retrieve NVT ratio, Stock to Flow ratio, and etc. We provide certain indicators to avoid any risks, assume upside or…
+- [CryptoQuant ERC20 Entity Status API](https://apis.io/apis/cryptoquant/cryptoquant-erc20-entity-status-api/) — Entity List of ERC20 API with Status
+- [CryptoQuant ERC20 Exchange Flows API](https://apis.io/apis/cryptoquant/cryptoquant-erc20-exchange-flows-api/) — This endpoint returns the flows of ERC20 tokens into exchange wallets for as far back as we track. Please note that the transfer generally occurs after a…
+- [CryptoQuant ERC20 Flow Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-erc20-flow-indicator-api/) — This namespace contains endpoints to retrieve entity flow based indicators. We provide certain indicators to avoid any risks, assume upside or downside…
+- [CryptoQuant ERC20 Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-erc20-market-data-api/) — This namespace contains endpoints to retrieve metrics related to the value of tokens.
+- [CryptoQuant ERC20 Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-erc20-network-data-api/) — The ERC20 Network Data API from CryptoQuant — 6 operation(s) for erc20 network data.
+- [CryptoQuant ETH 2.0 API](https://apis.io/apis/cryptoquant/cryptoquant-eth-2-0-api/) — Genesis event of ETH 2.0 requires at least 16,384 of 32-ETH validator deposits seven days before Dec 1. If not, the genesis event would postpone seven days…
+- [CryptoQuant ETH Entity Status API](https://apis.io/apis/cryptoquant/cryptoquant-eth-entity-status-api/) — Entity List of Ethereum API with Status
+- [CryptoQuant ETH Exchange Flows API](https://apis.io/apis/cryptoquant/cryptoquant-eth-exchange-flows-api/) — This endpoint returns the flows of ETH into exchange wallets for as far back as we track. We constantly keep updating new exchange wallets, which means that…
+- [CryptoQuant ETH Flow Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-eth-flow-indicator-api/) — This namespace contains endpoints to retrieve entity flow based indicators. We provide certain indicators to avoid any risks, assume upside or downside…
+- [CryptoQuant ETH Fund Data API](https://apis.io/apis/cryptoquant/cryptoquant-eth-fund-data-api/) — This namespace cointains endpoints to retreive metrics related to regulated funds such as trust, including market price, market volume, market premium, and…
+- [CryptoQuant ETH Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-eth-market-data-api/) — This namespace contains endpoints to retrieve metrics related to the value of ETH including price, etc. We provide USD and USDT spot price of ETH from…
+- [CryptoQuant ETH Market Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-eth-market-indicator-api/) — This namespace contains endpoints to retrieve Estimated Leverage Ratio. We provide certain indicators to avoid any risks, assume upside or downside…
+- [CryptoQuant ETH Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-eth-network-data-api/) — Ethereum on-chain network data including but not limited to token movements, fees, supply, address movements, etc. All metrics have data entries starting…
+- [CryptoQuant Latency API](https://apis.io/apis/cryptoquant/cryptoquant-latency-api/) — Data freshness. Append `/latency` to any v1 data endpoint to see how long after a block its data becomes collectable and fully processed.
+- [CryptoQuant Stablecoin Entity Status API](https://apis.io/apis/cryptoquant/cryptoquant-stablecoin-entity-status-api/) — Entity List of Stablecoin API with Status
+- [CryptoQuant Stablecoin Exchange Flows API](https://apis.io/apis/cryptoquant/cryptoquant-stablecoin-exchange-flows-api/) — This endpoint returns the flows of Stablecoin tokens into exchange wallets for as far back as we track. Please note that the transfer generally occurs after…
+- [CryptoQuant Stablecoin Flow Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-stablecoin-flow-indicator-api/) — This namespace contains endpoints to retrieve entity flow based indicators. We provide certain indicators to avoid any risks, assume upside or downside…
+- [CryptoQuant Stablecoin Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-stablecoin-market-data-api/) — This namespace contains endpoints to retrieve metrics related to the value of tokens, including price, market cap, etc.
+- [CryptoQuant Stablecoin Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-stablecoin-network-data-api/) — This namespace contains endpoint to retrieve on-chain network data for stablecoins including token transfers, issuance, addresses, etc. The earliest data…
+- [CryptoQuant TRX DEFI API](https://apis.io/apis/cryptoquant/cryptoquant-trx-defi-api/) — The TRX DEFI API from CryptoQuant — 2 operation(s) for trx defi.
+- [CryptoQuant TRX Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-trx-market-data-api/) — This namespace contains endpoints to retrieve metrics related to TRX Market Data.
+- [CryptoQuant TRX Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-trx-network-data-api/) — This namespace contains endpoints to retrieve metrics related to TRX Network Data.
+- [CryptoQuant XRP AMM Data API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-amm-data-api/) — This namespace contains endpoints to retrieve metrics related to XRP AMM Data. <br/> ### Supported AMM Pairs | Name | AMM Account | AMM | Status |…
+- [CryptoQuant XRP Dex Data API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-dex-data-api/) — This namespace contains endpoints to retrieve metrics related to XRP Dex.
+- [CryptoQuant XRP Entity Flows API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-entity-flows-api/) — This namespace contains endpoints to retrieve metrics related to XRP Entity Flows. Currently, We only supports Exchanges for available entities ###…
+- [CryptoQuant XRP Entity Status API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-entity-status-api/) — The XRP Entity Status API from CryptoQuant — 1 operation(s) for xrp entity status.
+- [CryptoQuant XRP Flow Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-flow-indicator-api/) — This namespace contains endpoints to retrieve metrics related to XRP Flow Indicators.
+- [CryptoQuant XRP Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-market-data-api/) — This namespace contains endpoints to retrieve metrics related to XRP Market Data.
+- [CryptoQuant XRP Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-network-data-api/) — This namespace contains endpoints to retrieve metrics related to XRP Network Data.
+- [CryptoQuant XRP Network Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-network-indicator-api/) — This namespace contains endpoints to retrieve metrics related to XRP Network Indicators.
 
 ### Published properties
 
@@ -88,7 +128,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cryptoquant Agentic Access](https://apis.io/agentic-access/cryptoquant/cryptoquant-agentic-access/)
+- [CryptoQuant Agentic Access](https://apis.io/agentic-access/cryptoquant/cryptoquant-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -130,49 +170,51 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cryptoquant Authentication](https://apis.io/security/cryptoquant/cryptoquant-authentication/)
-- [Cryptoquant Domain Security](https://apis.io/security/cryptoquant/cryptoquant-domain-security/)
+- [CryptoQuant Authentication](https://apis.io/security/cryptoquant/cryptoquant-authentication/)
+- [CryptoQuant Domain Security](https://apis.io/security/cryptoquant/cryptoquant-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cryptoquant Plans Pricing](https://apis.io/plans/cryptoquant/cryptoquant-plans-pricing/)
+- [CryptoQuant Plans Pricing](https://apis.io/plans/cryptoquant/cryptoquant-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cryptoquant Rate Limits](https://apis.io/rate-limits/cryptoquant/cryptoquant-rate-limits/)
+- [CryptoQuant Rate Limits](https://apis.io/rate-limits/cryptoquant/cryptoquant-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cryptoquant Finops](https://apis.io/finops/cryptoquant/cryptoquant-finops/)
+- [CryptoQuant Finops](https://apis.io/finops/cryptoquant/cryptoquant-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://cryptoquant.com/)
+- [Website](https://cryptoquant.com)
 - [Documentation](https://cryptoquant.com/docs)
+- [Getting started](https://docs.cryptoquant.com/guides/quickstart)
+- [API reference](https://docs.cryptoquant.com/)
 - [Pricing](https://cryptoquant.com/products/api)
 
 ## API Evangelist rating
 
-**Kin Score 30.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.9 |
+| Discoverability | 73.2 |
+| Contract quality | 67.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 29.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,20 +225,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.3** — Securities & Market Data
+**Regulatory alignment 15.7** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cryptoquant/](https://apis.io/providers/cryptoquant/).
 
