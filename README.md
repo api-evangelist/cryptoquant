@@ -72,7 +72,7 @@ CryptoQuant is a blockchain data analytics platform providing real-time and hist
 
 Everything profiled for CryptoQuant is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cryptoquant/](https://apis.io/providers/cryptoquant/)** — or go straight to one of the APIs or properties below.
 
-### APIs (45)
+### APIs (51)
 
 - [CryptoQuant Alt Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-alt-market-data-api/) — This namespace contains endpoints to retrieve metrics related to the value of tokens.
 - [CryptoQuant Available Endpoints API](https://apis.io/apis/cryptoquant/cryptoquant-available-endpoints-api/) — Discover all available endpoints
@@ -119,6 +119,12 @@ Everything profiled for CryptoQuant is published on APIs.io rather than in this 
 - [CryptoQuant XRP Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-market-data-api/) — This namespace contains endpoints to retrieve metrics related to XRP Market Data.
 - [CryptoQuant XRP Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-network-data-api/) — This namespace contains endpoints to retrieve metrics related to XRP Network Data.
 - [CryptoQuant XRP Network Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-xrp-network-indicator-api/) — This namespace contains endpoints to retrieve metrics related to XRP Network Indicators.
+- [CryptoQuant Exchange Flows API](https://apis.io/apis/cryptoquant/cryptoquant-exchange-flows-api/) — The Exchange Flows API from CryptoQuant — 7 operation(s) for exchange flows.
+- [CryptoQuant Indicator API](https://apis.io/apis/cryptoquant/cryptoquant-indicator-api/) — The Indicator API from CryptoQuant — 22 operation(s) for indicator.
+- [CryptoQuant Inter-Entity Flows API](https://apis.io/apis/cryptoquant/cryptoquant-inter-entity-flows-api/) — The Inter-Entity Flows API from CryptoQuant — 4 operation(s) for inter-entity flows.
+- [CryptoQuant Market Data API](https://apis.io/apis/cryptoquant/cryptoquant-market-data-api/) — The Market Data API from CryptoQuant — 1 operation(s) for market data.
+- [CryptoQuant Mining Pool Flows API](https://apis.io/apis/cryptoquant/cryptoquant-mining-pool-flows-api/) — The Mining Pool Flows API from CryptoQuant — 7 operation(s) for mining pool flows.
+- [CryptoQuant Network Data API](https://apis.io/apis/cryptoquant/cryptoquant-network-data-api/) — The Network Data API from CryptoQuant — 14 operation(s) for network data.
 
 ### Published properties
 
@@ -200,6 +206,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.cryptoquant.com/guides/quickstart)
 - [API reference](https://docs.cryptoquant.com/)
 - [Pricing](https://cryptoquant.com/products/api)
+- [Blog](https://cryptoquant.com/blog)
 
 ## API Evangelist rating
 
